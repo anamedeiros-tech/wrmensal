@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lions Car Club - Ecossistema de Performance G30</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600;700&family=Montserrat:wght@800&display=swap');
+        
+        :root {
+            --gold-primary: #C5A059;
+            --gold-light: #F2D091;
+            --dark-bg: #0c0c0e;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #0c0c0e;
+            background-image: linear-gradient(rgba(12, 12, 14, 0.94), rgba(12, 12, 14, 0.94)), url('https://raw.githubusercontent.com/anamedeiros-tech/logolions/gideão/Captura%20de%20tela%202026-04-30%20133104.png');
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            color: #e4e4e7;
+        }
+
+        .font-brand { font-family: 'Orbitron', sans-serif; }
+        .font-data { font-family: 'Montserrat', sans-serif; }
+        
+        .gold-gradient {
+            background: linear-gradient(135deg, #C5A059 0%, #F2D091 100%);
+        }
+
+        .card-meeting {
+            @apply bg-zinc-900/80 backdrop-blur-md border border-zinc-800 rounded-2xl p-6 transition-all hover:border-[#C5A059]/50;
+        }
+
+        .pillar-active {
+            @apply px-3 py-2 rounded-xl text-[10px] font-brand font-bold border border-[#C5A059] text-[#F2D091] bg-[#C5A059]/10 shadow-[0_0_15px_rgba(197,160,89,0.1)];
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0c0c0e; }
+        ::-webkit-scrollbar-thumb { background: #C5A059; border-radius: 10px; }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <!-- Cabeçalho -->
+    <header class="bg-zinc-950 text-white py-8 shadow-2xl border-b-4 border-[#C5A059] relative overflow-hidden">
+        <div class="absolute right-0 top-0 opacity-10 translate-x-1/4 -translate-y-1/4">
+             <img src="https://raw.githubusercontent.com/anamedeiros-tech/logolions/gideão/Captura%20de%20tela%202026-04-30%20133104.png" alt="Lion Logo Background" class="w-96">
+        </div>
+        
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center relative z-10">
+            <div class="flex items-center space-x-6">
+                <img src="https://raw.githubusercontent.com/anamedeiros-tech/logolions/gideão/Captura%20de%20tela%202026-04-30%20133104.png" alt="Lions Car Club Logo" class="h-20 w-20 object-contain border-2 border-[#C5A059] rounded-lg p-1 bg-zinc-900">
+                <div>
+                    <h1 class="text-3xl font-brand font-bold tracking-widest text-[#F2D091]">LIONS CAR CLUB</h1>
+                    <p class="text-zinc-100 text-[10px] font-brand tracking-[0.2em] mt-1 uppercase flex items-center">
+                        <i data-lucide="map-pin" class="w-3 h-3 mr-2 text-[#C5A059]"></i>
+                        <span class="border-b border-[#C5A059]/50 pb-0.5 text-white uppercase tracking-wider">WELINGTON WR VEÍCULOS</span>
+                    </p>
+                    <p class="text-zinc-400 text-sm uppercase tracking-widest font-semibold mt-3">Cultura de Performance • Consultoria G30</p>
+                </div>
+            </div>
+            <div class="mt-6 md:mt-0 text-right bg-zinc-900/50 p-4 rounded-lg border border-zinc-800">
+                <p class="text-xs text-zinc-500 uppercase font-bold tracking-tighter">Ciclo Estratégico</p>
+                <p class="text-xl font-brand text-white uppercase tracking-widest">MAIO 2026</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 mt-10 space-y-8">
+
+        <!-- Linha 1: Análise & Diagnóstico Técnico -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- 01. Gestão do Negócio: Análise de Números -->
+            <div class="card-meeting lg:col-span-2">
+                <div class="flex items-center mb-6 space-x-2">
+                    <i data-lucide="bar-chart-3" class="w-5 h-5 text-[#C5A059]"></i>
+                    <h2 class="font-brand text-sm font-bold uppercase tracking-wider">01. Gestão: Números de Performance (Abril)</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="text-center p-4 bg-black/40 rounded-xl border border-zinc-800">
+                        <p class="text-[10px] text-zinc-500 uppercase font-bold mb-2 tracking-widest">Vendas Reais</p>
+                        <span class="text-2xl font-data font-extrabold text-[#F2D091]">06</span>
+                    </div>
+                    <div class="text-center p-4 bg-black/40 rounded-xl border border-zinc-800">
+                        <p class="text-[10px] text-zinc-500 uppercase font-bold mb-2 tracking-widest">Estoque Pronto</p>
+                        <span class="text-2xl font-data font-extrabold text-white">06</span>
+                        <p class="text-[8px] text-zinc-500 mt-1 uppercase font-bold tracking-widest text-red-400">Gargalo Logístico</p>
+                    </div>
+                    <div class="text-center p-4 bg-black/40 rounded-xl border border-zinc-800">
+                        <p class="text-[10px] text-zinc-500 uppercase font-bold mb-2 tracking-widest">Engajamento Operacional</p>
+                        <span class="text-xl font-data font-extrabold text-red-600 uppercase tracking-tighter">ESTAGNADO</span>
+                        <p class="text-[8px] text-zinc-600 mt-1 uppercase font-bold tracking-tighter">Baixa Preparação</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Diagnóstico de Disrupções -->
+            <div class="card-meeting border-[#C5A059]/30 bg-[#C5A059]/5">
+                <div class="flex items-center mb-4 space-x-2">
+                    <i data-lucide="microscope" class="w-5 h-5 text-[#F2D091]"></i>
+                    <h2 class="font-brand text-xs font-bold uppercase tracking-wider text-[#F2D091]">Diagnóstico de Disrupções</h2>
+                </div>
+                <div class="space-y-4">
+                    <div class="p-3 bg-black/40 rounded-lg border border-zinc-800">
+                        <p class="text-[9px] text-[#C5A059] font-bold uppercase mb-1">Inércia de Fluxo Externo (Mura)</p>
+                        <p class="text-[11px] text-zinc-300 leading-tight italic">Atrasos de 60 a 90 dias em serviços externos. Quebra de cadência na reposição de pátio.</p>
+                    </div>
+                    <div class="p-3 bg-black/40 rounded-lg border border-zinc-800">
+                        <p class="text-[9px] text-[#C5A059] font-bold uppercase mb-1">Ociosidade de Capital (Muda)</p>
+                        <p class="text-[11px] text-zinc-300 leading-tight italic">Capital imobilizado em veículos fora do salão. A loja paga pelo estoque que não pode ser ofertado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Linha 2: Protocolo de Preparação Acelerada -->
+        <div class="card-meeting border-[#C5A059]/40 bg-zinc-950/80">
+            <div class="flex items-center mb-6 space-x-2">
+                <i data-lucide="clipboard-check" class="w-5 h-5 text-[#C5A059]"></i>
+                <h2 class="font-brand text-sm font-bold uppercase tracking-wider text-[#C5A059]">02. Protocolo de Preparação G30</h2>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="space-y-4">
+                    <h3 class="text-xs font-brand font-bold text-white uppercase flex items-center">
+                        <span class="w-2 h-2 bg-[#C5A059] rounded-full mr-2"></span> Checklist e Priorização
+                    </h3>
+                    <p class="text-[11px] text-zinc-400 leading-relaxed">
+                        Garantir checklist detalhado (Reparo + Estética). Agrupar por categorias: <span class="text-white font-bold">Essenciais vs. Complementares</span>.
+                    </p>
+                    <div class="p-3 bg-red-500/5 rounded-lg border border-red-500/20">
+                        <p class="text-[10px] text-red-500 font-bold uppercase">URGENTE: PRIORITÁRIO</p>
+                        <p class="text-[11px] text-zinc-300">Peças que impactam <span class="text-white font-bold">segurança e funcionamento</span> do veículo devem ser priorizadas no fluxo da oficina.</p>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <h3 class="text-xs font-brand font-bold text-white uppercase flex items-center">
+                        <span class="w-2 h-2 bg-[#C5A059] rounded-full mr-2"></span> Cotação e Fornecedores
+                    </h3>
+                    <p class="text-[11px] text-zinc-400 leading-relaxed">
+                        A lentidão nas cotações trava o estoque. É <span class="text-white font-bold uppercase italic underline">MUITO IMPORTANTE</span> focar em:
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-[11px] text-zinc-300">
+                            <i data-lucide="clock-arrow-up" class="w-3 h-3 mr-2 text-[#C5A059] mt-0.5"></i>
+                            Solicitar preços e, principalmente, <strong>PRAZOS DE ENTREGA</strong>.
+                        </li>
+                        <li class="flex items-start text-[11px] text-zinc-300">
+                            <i data-lucide="check-circle-2" class="w-3 h-3 mr-2 text-[#C5A059] mt-0.5"></i>
+                            Avaliar reputação e histórico para evitar atrasos ou baixa qualidade.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Linha 3: Missões Práticas & Alavanca -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="card-meeting">
+                <div class="flex items-center mb-6 space-x-2">
+                    <i data-lucide="target" class="w-5 h-5 text-[#C5A059]"></i>
+                    <h2 class="font-brand text-sm font-bold uppercase tracking-wider">03. Missões de Ataque (Imediato)</h2>
+                </div>
+                <div class="space-y-3">
+                    <div class="flex items-center p-3 bg-zinc-800/20 rounded-xl border-l-2 border-[#C5A059]">
+                        <span class="w-8 font-brand text-[#C5A059] text-xs font-bold">M1</span>
+                        <p class="text-xs font-semibold uppercase tracking-tight text-zinc-300">Criativos G30: Aplicar novos modelos para os 6 carros prontos</p>
+                    </div>
+                    <div class="flex items-center p-3 bg-zinc-800/20 rounded-xl border-l-2 border-[#C5A059]">
+                        <span class="w-8 font-brand text-[#C5A059] text-xs font-bold">M2</span>
+                        <p class="text-xs font-semibold uppercase tracking-tight text-zinc-300">Prova Social: Coletar e subir 2 depoimentos reais para o tráfego pago</p>
+                    </div>
+                    <div class="flex items-center p-3 bg-zinc-800/20 rounded-xl border-l-2 border-[#C5A059]">
+                        <span class="w-8 font-brand text-[#C5A059] text-xs font-bold">M3</span>
+                        <p class="text-xs font-semibold uppercase tracking-tight text-zinc-300">Oficina: Revisar cotações de peças "na rua" com foco em PRAZO</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-meeting border-emerald-900/30">
+                <div class="flex items-center mb-4 space-x-2 text-emerald-500">
+                    <i data-lucide="rocket" class="w-5 h-5"></i>
+                    <h2 class="font-brand text-sm font-bold uppercase tracking-wider">04. Alavanca de Giro</h2>
+                </div>
+                <div class="p-4 bg-emerald-950/20 rounded-xl border border-emerald-500/20">
+                    <h4 class="font-bold text-sm mb-1 text-emerald-400">Eficiência de Tráfego Seletivo</h4>
+                    <p class="text-[11px] text-zinc-400 italic leading-relaxed">
+                        "Concentrar verba de marketing nos ativos liberados. Evitar prospecção de estoque em preparação para reduzir atrito."
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Linha 4: Metas & Cronograma -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="card-meeting border-[#C5A059]/40 bg-zinc-950">
+                <div class="flex items-center mb-6 space-x-2">
+                    <i data-lucide="flag" class="w-5 h-5 text-[#C5A059]"></i>
+                    <h2 class="font-brand text-sm font-bold uppercase tracking-wider text-[#C5A059]">05. Metas de Performance (Maio 2026)</h2>
+                </div>
+                <div class="grid grid-cols-2 gap-4 text-center">
+                    <div class="border-r border-zinc-800">
+                        <p class="text-[10px] text-zinc-500 uppercase font-bold mb-1 tracking-widest">Meta Realista</p>
+                        <span class="text-5xl font-data font-extrabold text-white">10</span>
+                        <p class="text-[8px] text-zinc-600 mt-1 uppercase font-bold">Unidades</p>
+                    </div>
+                    <div>
+                        <p class="text-[10px] text-zinc-500 uppercase font-bold mb-1 tracking-widest">Estoque Pronto</p>
+                        <span class="text-5xl font-data font-extrabold text-[#F2D091]">06</span>
+                        <p class="text-[8px] text-zinc-600 mt-1 uppercase font-bold">Unidades</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-meeting border-[#C5A059]/20 bg-zinc-950/60">
+                <div class="flex items-center mb-4 space-x-2">
+                    <i data-lucide="calendar-range" class="w-5 h-5 text-[#F2D091]"></i>
+                    <h2 class="font-brand text-sm font-bold uppercase tracking-wider text-[#F2D091]">06. Cronograma G30</h2>
+                </div>
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center text-[11px] py-2 border-b border-zinc-800/50">
+                        <span class="text-zinc-300 font-bold uppercase italic tracking-tight">Instagram Review (Novos Criativos)</span>
+                        <span class="text-[#C5A059] font-brand uppercase">15/05 às 10:00</span>
+                    </div>
+                    <div class="flex justify-between items-center text-[11px] py-2 border-b border-zinc-800/50">
+                        <span class="text-zinc-300 font-bold uppercase italic tracking-tight">Alinhamento de Tráfego com Wirley</span>
+                        <span class="text-[#C5A059] font-brand uppercase">15/05 às 14:00</span>
+                    </div>
+                    <div class="flex justify-between items-center text-[11px] py-2">
+                        <span class="text-zinc-300 font-bold uppercase italic tracking-tight">Check-up Operacional (Preparação)</span>
+                        <span class="text-emerald-500 font-brand uppercase">Em Pesquisa</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="mt-16 text-center opacity-30">
+        <p class="text-[8px] font-brand tracking-[0.6em] uppercase">Welington WR Veículos • Ecossistema de Performance G30 • 2026</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
